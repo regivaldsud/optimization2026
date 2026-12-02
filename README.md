@@ -1,144 +1,70 @@
-# Optimization 2026
+<div align="center">
 
-Repositório oficial da disciplina **Otimização 2026 - Programa de Pós-Graduação em Engenharia Elétrica - PPGEE/UFAM**.
+# OPTIMIZATION 2026
 
-Este repositório será utilizado para disponibilização de materiais, atividades e submissão dos trabalhos pelos alunos.
+**Material da disciplina de Otimização 2026/1 do Programa de Pós-Graduação em Engenharia Elétrica da UFAM e atividades entregues.**
 
-Link turma whatsapp: https://chat.whatsapp.com/Jhe0vKPwNovJpLTXjmY8Iu
+</div>
 
----
+<div align="justify">
 
-## 📁 Estrutura do Repositório
+## 1 O QUE É
+
+Este repositório é uma cópia (*fork*) do repositório oficial da disciplina Otimização 2026, do Programa de Pós-Graduação em Engenharia Elétrica (PPGEE) da Universidade Federal do Amazonas (UFAM). Não se trata de programa: o repositório reúne os materiais das aulas, os enunciados das atividades e a pasta de submissão dos trabalhos do aluno.
+
+O repositório original é utilizado pelo docente para disponibilizar o conteúdo e receber as submissões; esta cópia serve para acompanhar o material e preparar as entregas antes de enviá-las ao repositório da disciplina.
+
+## 2 O QUE FAZ
+
+- **Materiais das aulas** (`materiais/AULAXX/`): slides, notas de aula, códigos em Julia e Python e referências, incluindo introdução à otimização, conjuntos e funções convexas, revisão de álgebra linear e cálculo, condições de otimalidade (sem restrições, com restrições de igualdade e de desigualdade), algoritmos de solução e métodos quase-Newton.
+- **Problemas de escalonamento**: *notebooks* em Julia sobre escalonamento de máquina, *job shop* (subconjunto da JSPLIB) e *flow shop*, com análise de complexidade, decomposições e as instâncias de dados correspondentes.
+- **Atividades** (`atividades/AULAXX/` e `atividades/TRABALHOXX/`): enunciados em PDF, *notebooks* base e instruções dos trabalhos.
+- **Submissões do aluno** (`alunos/<usuário do GitHub>/AULAXX/`): *notebooks*, scripts em Julia, resultados e gráficos das atividades resolvidas.
+
+## 3 TELAS
+
+Este repositório reúne documentos e não possui telas de programa.
+
+## 4 COMO INSTALAR
+
+Não há instalação. O material é acessado diretamente no GitHub, em <https://github.com/regivaldsud/optimization2026>, ou clonado com:
+
+```bash
+git clone https://github.com/regivaldsud/optimization2026.git
+```
+
+Para executar os *notebooks*, é necessário ter o Jupyter com o *kernel* de Julia (pacotes JuMP e HiGHS) e, quando aplicável, Python.
+
+## 5 COMO USAR
+
+1. Consulte em `materiais/AULAXX/` o conteúdo da aula correspondente.
+2. Leia o enunciado da atividade em `atividades/AULAXX/` ou `atividades/TRABALHOXX/`.
+3. Resolva a atividade na pasta `alunos/<usuário do GitHub>/AULAXX/`, mantendo a numeração das aulas no padrão `AULA01`, `AULA02`, …, `AULA10`.
+4. Envie a submissão ao repositório da disciplina, conforme as regras abaixo.
+
+Regras da disciplina: o nome da pasta do aluno deve ser exatamente o usuário do GitHub; cada atividade é submetida dentro da pasta da aula correspondente; o `README.md` da pasta do aluno deve conter o nome completo e, para alunos regulares, o número de matrícula. Não é permitido alterar arquivos de outros alunos nem a estrutura do repositório; devem ser submetidos apenas os arquivos necessários.
+
+## 6 DADOS E SEGURANÇA
+
+O repositório é público e contém apenas material didático e atividades acadêmicas. Dados pessoais exigidos pela disciplina (nome completo e matrícula) devem ser informados somente no `README.md` da pasta do aluno, conforme a regra da disciplina; nenhuma senha, token ou outro dado sensível deve ser incluído nos arquivos.
+
+## 7 DESENVOLVIMENTO
+
+Tecnologias utilizadas: Julia (JuMP e HiGHS), Python (quando aplicável) e Jupyter Notebooks.
+
+Estrutura do repositório:
 
 ```
 optimization2026/
-├── materiais/
-├── atividades/
-└── alunos/
+├── materiais/     materiais de cada aula (AULAXX/)
+├── atividades/    enunciados e arquivos base (AULAXX/, TRABALHOXX/)
+└── alunos/        submissões, uma pasta por usuário do GitHub (alunos/<usuário>/AULAXX/)
 ```
 
-### 🔹 `materiais/`
-Contém os materiais de cada aula.
+Para atualizar esta cópia com o repositório original da disciplina, use a opção *Sync fork* do GitHub ou `gh repo sync regivaldsud/optimization2026`. As instâncias de dados de *flow shop* acompanham sua própria licença em `materiais/AULA06/fssp_problems/LICENSE_dataset.txt`.
 
-```
-materiais/AULAXX/
-```
-
-Exemplos:
-- Slides
-- Notas de aula
-- Códigos (Julia / Python)
-- Referências
+</div>
 
 ---
 
-### 🔹 `atividades/`
-Contém os enunciados e arquivos base das atividades.
-
-```
-atividades/AULAXX/
-```
-
-Exemplos:
-- PDFs com enunciado
-- Notebooks (.ipynb)
-- Bases de dados
-- Scripts auxiliares
-
----
-
-### 🔹 `alunos/`
-Cada aluno deve criar sua própria pasta utilizando seu **username do GitHub**:
-
-```
-alunos/<github_username>/
-```
-
-Dentro dela, organizar as submissões por aula:
-
-```
-alunos/<github_username>/AULAXX/
-```
-
----
-
-## 📌 Exemplo de Organização
-
-```
-optimization2026/
-├── materiais/
-│   ├── AULA01/
-│   └── AULA02/
-│
-├── atividades/
-│   ├── AULA01/
-│   └── AULA02/
-│
-└── alunos/
-    ├── joaosilva/
-    │   ├── AULA01/
-    │   │   └── atividade.ipynb
-    │   └── AULA02/
-    │       └── atividade.ipynb
-    │
-    └── mariaoliveira/
-        ├── AULA01/
-        └── AULA02/
-```
-
----
-
-## 📏 Convenções
-
-- As aulas devem seguir o padrão:
-
-  ```
-  AULA01, AULA02, ..., AULA10, ...
-  ```
-
-- O nome da pasta do aluno deve ser exatamente o **username do GitHub**
-
-- Cada atividade deve ser submetida dentro da pasta da aula correspondente
-
----
-
-## 📥 Submissão de Atividades
-
-Cada aluno deve:
-
-1. Criar sua pasta em:
-   ```
-   alunos/<seu_username>/
-   ```
-
-2. Criar a estrutura por aula:
-   ```
-   alunos/<seu_username>/AULAXX/
-   ```
-
-3. Inserir os arquivos da atividade dentro da pasta correspondente
-
-4. Coloque no README.md da sua pasta o seu nome completo e número de matrícula para alunos regulares. Alunos especiais somente nome completo.
-
----
-
-## ⚠️ Observações Importantes
-
-- Não alterar arquivos de outros alunos
-- Não modificar a estrutura do repositório
-- Manter organização e nomenclatura padrão
-- Submeter apenas arquivos necessários
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-- Julia (JuMP, HiGHS)
-- Python (quando aplicável)
-- Jupyter Notebooks
-
----
-
-## 👨‍🏫 Responsável
-
-Kenny Vinente dos Santos, D. Eng.
+<div align="center"><sub>Família SIGER — abre e atualiza pelo SIGERALL.</sub></div>
